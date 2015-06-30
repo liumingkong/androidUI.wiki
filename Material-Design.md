@@ -21,3 +21,6 @@ Welcome to the androidUI wiki!
 [Material-ish Progress](https://github.com/pnikosis/materialish-progress)
 
 [MaterialViewPager](https://github.com/florent37/MaterialViewPager)
+
+[RippleEffect](https://github.com/traex/RippleEffect)
+
