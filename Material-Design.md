@@ -19,3 +19,5 @@ Welcome to the androidUI wiki!
 [MaterialNavigationDrawer](https://github.com/neokree/MaterialNavigationDrawer)
 
 [Material-ish Progress](https://github.com/pnikosis/materialish-progress)
+
+[MaterialViewPager](https://github.com/florent37/MaterialViewPager)
